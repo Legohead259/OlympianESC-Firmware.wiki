@@ -7,11 +7,11 @@ This is necessary because Micro-ROS requires the ROS2 toolchain to be installed 
 This is best done in Ubuntu, but I personally run a Windows machine.
 As we will see, this will introduce some complication, but nothing that cannot be overcome thanks to an amazing community of developers behind WSL2.
 
-## Installing the Development Environment
+# Installing the Development Environment
 As previously stated, this project extensively uses Visual Studio Code for the programming environment.
 We will also be using [PlatformIO](https://platformio.org/) for code compilation and uploading.
 
-### Install VS Code and git VCS
+## Install VS Code and git VCS
 [Download VisualStudio Code](https://code.visualstudio.com/download) from Microsoft and install it following the on-screen prompts.
 Alternatively, it can be installed from the command prompt as an administrative user via:
 
@@ -52,7 +52,7 @@ gh version 2.36.0 (2023-10-03)
 https://github.com/cli/cli/releases/tag/v2.36.0
 ```
 
-### Install Extensions for VSCode
+## Install Extensions for VSCode
 If all the software has been installed correctly, we can now install the required extensions.
 [PlatformIO](https://platformio.org/) is an advanced development environment for embedded systems.
 It has excellent integration with VSCode that allows for large projects to be more easily managed and programmed.
@@ -72,7 +72,7 @@ code --install-extension ms-vscode.cpptools
 code --install-extension ms-vscode-remote.remote-wsl
 ```
 
-### Setting up WSL2
+## Setting up WSL2
 First, ensure that your machine has enabled the WSL2 service.
 Go to the start menu and search for "Turn Windows features on or off".
 Find the Windows Subsystem for Linux option and check the box next to it.
@@ -95,11 +95,11 @@ Set your username and password and the set up will be complete!
 
 ![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/547a6ebe-016a-42bd-9f04-5e5e17aaf5b3)
 
-### Install PuTTY
+## Install PuTTY
 For debugging, it may be necessary to have a terminal application on the host PC.
 It is strongly recommended to install to install [PuTTY](https://putty.org/) and use it to connect to a serial converter.
 
-## Hardware
+# Hardware
 This project uses the [SparkFun IOT BLDC development board](https://www.sparkfun.com/products/22132) as the main hardware.
 It connects to the host PC via a USB-C cable which delivers data and power to the board.
 Typical USB ports on PCs are limited to 1A current draws, so running the motor in a high-performance or high-torque mode is not possible.
@@ -108,7 +108,7 @@ For higher power applications, refer to a custom ESC or modify a VESC.
 
 ![SparkFun IOT Brushless Motor Driver](https://cdn.sparkfun.com/assets/parts/2/1/9/9/5/22132-_01.jpg)
 
-### Debugging
+## Debugging
 It is desirable for the board to have debug print statements when the code is not performing as expected.
 Since the main USB bus will be occupied handling the Micro-ROS agent connection, we need a secondary bus.
 The `Serial1` bus is broken out to pins 12 and 15 according to the table below. 
@@ -120,5 +120,5 @@ An off-the-shelf UART to USB converter can be used to read in debug data through
 | 12  | RXD  | Data Receive   | 
 | GND | GND  | Digital ground |
 
-### Hardware Block Diagram
+## Hardware Block Diagram
 ![Hardware Block Diagram](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/cdc4fc38-679a-441d-a1af-f9b9f4cec946)
