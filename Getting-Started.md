@@ -8,12 +8,10 @@ This is best done in Ubuntu, but I personally run a Windows machine.
 As we will see, this will introduce some complication, but nothing that cannot be overcome thanks to an amazing community of developers behind WSL2.
 
 ## Installing the Development Environment
-As previously stated, this project extensively uses Visual Studio Code for the programming enviornment.
-To compile and upload code for the hardware, we will also be using the PlatformIO extension.
-To automatically install and initialize the environment, download the [initialization scripts](https://github.com/Legohead259/Thetis-Firmware/blob/master/scripts/) and execute `1-dev_environment_setup.bat` as an administrator, following the on-screen prompts.
-It will go through the steps discussed in the following sections.
+As previously stated, this project extensively uses Visual Studio Code for the programming environment.
+We will also be using [PlatformIO](https://platformio.org/) for code compilation and uploading.
 
-### Step 1: Install VS Code and git VCS
+### Install VS Code and git VCS
 [Download VisualStudio Code](https://code.visualstudio.com/download) from Microsoft and install it following the on-screen prompts.
 Alternatively, it can be installed from the command prompt as an administrative user via:
 
@@ -54,8 +52,9 @@ gh version 2.36.0 (2023-10-03)
 https://github.com/cli/cli/releases/tag/v2.36.0
 ```
 
-### Step Two: Install Extensions for VSCode
-If all the software has been installed correctly, we can now install the required extensions.[PlatformIO](https://platformio.org/) is an advanced development environment for embedded systems.
+### Install Extensions for VSCode
+If all the software has been installed correctly, we can now install the required extensions.
+[PlatformIO](https://platformio.org/) is an advanced development environment for embedded systems.
 It has excellent integration with VSCode that allows for large projects to be more easily managed and programmed.
 To install PlatformIO through the VSCode GUI, open the application and look for the "Extensions" tab on the left-hand side (in red).
 Select it, then search for PlatformIO in the marketplace (green).
@@ -72,3 +71,27 @@ code --install-extension platformio.platformio-ide
 code --install-extension ms-vscode.cpptools
 code --install-extension ms-vscode-remote.remote-wsl
 ```
+
+### Setting up WSL2
+First, ensure that your machine has enabled the WSL2 service.
+Go to the start menu and search for "Turn Windows features on or off".
+Find the Windows Subsystem for Linux option and check the box next to it.
+
+[TODO: UPLOAD SCREEN SHOT OF WSL2 OPTIONS]
+
+Next run the command prompt as an administrator and execute the following command:
+
+```
+wsl --install ubuntu-22.04
+```
+
+This version of Ubuntu is in Long Term Support (LTS) and is recommended by the the Open Source Robotics Foundation (OSRF) for running ROS2.
+WSL2 will install Ubuntu automatically as a lightweight virtual machine.
+Follow the on-screen prompts for the installation.
+
+Once the image is downloaded, restart your PC and launch Ubuntu from the start menu.
+It will take a moment to install, then you will be prompted for a UNIX username and password.
+Set your username and password and the set up will be complete!
+
+[TODO: INSERT PICTURES OF UBUNTU LOGS]
+
