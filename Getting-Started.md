@@ -94,3 +94,28 @@ It will take a moment to install, then you will be prompted for a UNIX username 
 Set your username and password and the set up will be complete!
 
 ![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/547a6ebe-016a-42bd-9f04-5e5e17aaf5b3)
+
+### Install PuTTY
+For debugging, it may be necessary to have a terminal application on the host PC.
+It is strongly recommended to install to install [PuTTY](https://putty.org/) and use it to connect to a serial converter.
+
+## Hardware
+This project uses the [SparkFun IOT BLDC development board](https://www.sparkfun.com/products/22132) as the main hardware.
+It connects to the host PC via a USB-C cable which delivers data and power to the board.
+Typical USB ports on PCs are limited to 1A current draws, so running the motor in a high-performance or high-torque mode is not possible.
+This is merely for demonstration and proof of concept purposes.
+For higher power applications, refer to a custom ESC or modify a VESC.
+
+![SparkFun IOT Brushless Motor Driver](https://cdn.sparkfun.com/assets/parts/2/1/9/9/5/22132-_01.jpg)
+
+### Debugging
+It is desirable for the board to have debug print statements when the code is not performing as expected.
+Since the main USB bus will be occupied handling the Micro-ROS agent connection, we need a secondary bus.
+The `Serial1` bus is broken out to pins 12 and 15 according to the table below. 
+An off-the-shelf UART to USB converter can be used to read in debug data through PuTTY.
+
+| Pin | Name | Purpose        |
+|-----|------|----------------|
+| 15  | TXD  | Data transmit  |
+| 12  | RXD  | Data Receive   | 
+| GND | GND  | Digital ground |
