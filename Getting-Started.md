@@ -119,3 +119,6 @@ An off-the-shelf UART to USB converter can be used to read in debug data through
 | 15  | TXD  | Data transmit  |
 | 12  | RXD  | Data Receive   | 
 | GND | GND  | Digital ground |
+
+### Hardware Block Diagram
+![Hardware Block Diagram](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/cdc4fc38-679a-441d-a1af-f9b9f4cec946)
