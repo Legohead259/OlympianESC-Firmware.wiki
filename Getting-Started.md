@@ -59,14 +59,16 @@ If all the software has been installed correctly, we can now install the require
 It has excellent integration with VSCode that allows for large projects to be more easily managed and programmed.
 To install PlatformIO through the VSCode GUI, open the application and look for the "Extensions" tab on the left-hand side (in red).
 Select it, then search for PlatformIO in the marketplace (green).
-Do the same for CPP Tools (blue) if not already installed.
+Do the same for CPP Tools (blue) and WSL (orange) if not already installed.
 
 ![vscode_extension_platformio](https://github.com/Legohead259/Thetis-Firmware/assets/8077426/b968ce42-4609-4e99-baf6-2b7141576d35)
 ![vscode_extension_cpptools](https://github.com/Legohead259/Thetis-Firmware/assets/8077426/0227449c-285a-4520-aa28-f5f537a7c062)
+![vs_code_extension_wsl](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/5b8e2702-e489-4743-8fff-5382059c45b9)
 
 Alternatively, these can be installed in the command prompt with:
 
 ```
 code --install-extension platformio.platformio-ide
 code --install-extension ms-vscode.cpptools
+code --install-extension ms-vscode-remote.remote-wsl
 ```
