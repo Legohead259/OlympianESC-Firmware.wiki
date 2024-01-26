@@ -17,7 +17,13 @@ This access to low-level hardware and interfaces means Micro-ROS can more reliab
 Briefly, ROS2 (Macenski, 2022) is a distributed architecture for general robotics that acts as a middleware between "nodes" on a network.
 Each node functions independently of others and can share data or commands through three different data distribution service (DDS) methods: publisher/subscriber, client/server, or action client/action server.
 This architecture allows a ROS2 system to be largely hardware and platform agnostic, which makes implementing an open architecture system easier.
-The system graph below shows 
+
+The system diagram below shows an example ROS2 application concerning a turntable for calibrating an inertial measurement unit.
+Data flows between nodes through topics that nodes can publish to and others can subscribe.
+Other nodes are running services that trigger an action or return data when a client connects to the service and makes a request.
+Sensors are connected to drivers running inside the node that bridge the real-world to the digital one.
+
+[TODO: Insert ROS graph for calibration table]
 
 # Installing the Development Environment
 As previously stated, this project extensively uses Visual Studio Code for the programming environment.
