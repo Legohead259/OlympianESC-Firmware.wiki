@@ -1,0 +1,6 @@
+Add references to the references.bib file as if they were going into a LaTeX file.
+To generate references from the references.bib file, execute the following command in the root directory:
+
+pandoc -t markdown_strict --citeproc ref/reference_entry.tex -o References.md --bibliography ref/references.bib
+
+Based on the StackOverflow thread: https://tex.stackexchange.com/questions/610876/generating-markdown-from-bib-file
