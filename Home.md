@@ -5,7 +5,8 @@ The end goal of this project is ultimately education on the subject, but it will
 Therefore, the purpose of the Wiki will be to try and document as much as possible, to cultivate a foundation of knowledge regarding Micro-ROS and one of its applications in the embedded world!
 
 # Table of Contents
-Chapter 1: [[Getting Started]] \\
+Chapter 1: [[Getting Started]]
+
 Appendix A: [[References]]
 
 # Glossary
