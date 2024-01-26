@@ -7,6 +7,8 @@ Therefore, the purpose of the Wiki will be to try and document as much as possib
 # Table of Contents
 Chapter 1: [[Getting Started]]
 
+Appendix A: [[References]]
+
 # Glossary
 **BLDC** - Brushless DC motor
 
