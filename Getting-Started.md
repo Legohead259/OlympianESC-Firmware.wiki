@@ -7,6 +7,18 @@ This is necessary because Micro-ROS requires the ROS2 toolchain to be installed 
 This is best done in Ubuntu, but I personally run a Windows machine.
 As we will see, this will introduce some complication, but nothing that cannot be overcome thanks to an amazing community of developers behind WSL2.
 
+# What is Micro-ROS?
+[Micro-ROS](https://micro.ros.org/) is a project that puts [Robot Operating System 2 (ROS2)](https://www.ros.org/) onto microcontrollers for embedded applications. 
+It uses an optimized client API that can directly interface with a ROS2 application through an Agent node.
+The Micro-ROS client can be loaded onto a microcontroller running a Real-Time Operating System (RTOS) and interact directly with hardware more reliably and faster than a ROS2 application running on a general purpose operating system like Windows or Ubuntu.
+This access to low-level hardware and interfaces means Micro-ROS can more reliably control equipment like motors, sensors, and actuators while maintaining the same architecture as a native ROS2 system.
+
+## What is ROS2
+Briefly, ROS2 is a distributed architecture for general robotics that acts as a middleware between "nodes" on a network.
+Each node functions independently of others and can share data or commands through three different data distribution service (DDS) methods: publisher/subscriber, client/server, or action client/action server.
+This architecture allows a ROS2 system to be largely hardware and platform agnostic, which makes implementing an open architecture system easier.
+The system graph below shows 
+
 # Installing the Development Environment
 As previously stated, this project extensively uses Visual Studio Code for the programming environment.
 We will also be using [PlatformIO](https://platformio.org/) for code compilation and uploading.
