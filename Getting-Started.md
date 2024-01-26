@@ -23,7 +23,7 @@ Data flows between nodes through topics that nodes can publish to and others can
 Other nodes are running services that trigger an action or return data when a client connects to the service and makes a request.
 Sensors are connected to drivers running inside the node that bridge the real-world to the digital one.
 
-[TODO: Insert ROS graph for calibration table]
+![CalibrationMachine ROS Architecture](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/bb95b818-9bcf-475f-86ab-d19bf7b424d4)
 
 # Installing the Development Environment
 As previously stated, this project extensively uses Visual Studio Code for the programming environment.
