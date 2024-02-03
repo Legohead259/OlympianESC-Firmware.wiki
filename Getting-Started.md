@@ -131,6 +131,9 @@ For higher power applications, refer to a custom ESC or modify a VESC.
 
 ![SparkFun IOT Brushless Motor Driver](https://cdn.sparkfun.com/assets/parts/2/1/9/9/5/22132-_01.jpg)
 
+## Connect to WSL2 Through USBIPD
+Follow the guide [here](https://learn.microsoft.com/en-us/windows/wsl/connect-usb).
+
 ## Debugging
 It is desirable for the board to have debug print statements when the code is not performing as expected.
 Since the main USB bus will be occupied handling the Micro-ROS agent connection, we need a secondary bus.
