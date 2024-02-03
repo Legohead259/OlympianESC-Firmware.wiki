@@ -96,7 +96,7 @@ Go to the start menu and search for "Turn Windows features on or off".
 Find the "Windows Subsystem for Linux" (red) and the "Virtual Machine Platform" (orange) options and check the box next to it.
 Your PC will have to reset after this change is made.
 
-![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/f152117c-b9fa-4d47-b402-044d07a924fd)
+![windows_features](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/b31650ab-57a6-4969-ad84-fad36516d353)
 
 Next run the command prompt as an administrator and execute the following commands:
 
