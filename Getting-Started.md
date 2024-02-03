@@ -93,14 +93,14 @@ code --install-extension ms-vscode-remote.remote-wsl
 ## Setting up WSL2
 First, ensure that your machine has enabled the WSL2 service.
 Go to the start menu and search for "Turn Windows features on or off".
-Find the Windows Subsystem for Linux option and check the box next to it.
+Find the "Windows Subsystem for Linux" (orange) and the "Virtual Machine Platform" options and check the box next to it.
 
 ![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/f152117c-b9fa-4d47-b402-044d07a924fd)
 
 Next run the command prompt as an administrator and execute the following command:
 
 ```
-wsl --install ubuntu-22.04
+wsl --install -d ubuntu-22.04
 ```
 
 This version of Ubuntu is in Long Term Support (LTS) and is recommended by the the Open Source Robotics Foundation (OSRF) for running ROS2.
