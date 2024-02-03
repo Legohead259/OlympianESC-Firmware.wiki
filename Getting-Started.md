@@ -93,12 +93,17 @@ code --install-extension ms-vscode-remote.remote-wsl
 ## Setting up WSL2
 First, ensure that your machine has enabled the WSL2 service.
 Go to the start menu and search for "Turn Windows features on or off".
-Find the "Windows Subsystem for Linux" (orange) and the "Virtual Machine Platform" options and check the box next to it.
+Find the "Windows Subsystem for Linux" (red) and the "Virtual Machine Platform" (orange) options and check the box next to it.
+Your PC will have to reset after this change is made.
 
 ![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/f152117c-b9fa-4d47-b402-044d07a924fd)
 
-Next run the command prompt as an administrator and execute the following command:
+Next run the command prompt as an administrator and execute the following commands:
 
+```
+wsl --set-default-version 2
+```
+and
 ```
 wsl --install -d ubuntu-22.04
 ```
