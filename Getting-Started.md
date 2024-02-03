@@ -116,7 +116,7 @@ Once the image is downloaded, restart your PC and launch Ubuntu from the start m
 It will take a moment to install, then you will be prompted for a UNIX username and password.
 Set your username and password and the set up will be complete!
 
-![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/547a6ebe-016a-42bd-9f04-5e5e17aaf5b3)
+![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/1e38f64c-d97f-4b68-a6c4-cb02518b02f9)
 
 ## Install PuTTY
 For debugging, it may be necessary to have a terminal application on the host PC.
