@@ -135,8 +135,8 @@ chmod +x ws-initialize-linux.sh && ./ws-initialize-linux.sh
 
 This script will install ROS2 and MicroROS automatically and clone the other repositories used for this project.
 
-[!NOTE]
-Once this script completes, it will automatically restart your WSL2 instance once complete.
+> [!NOTE]
+> Once this script completes, it will automatically restart your WSL2 instance once complete.
 
 ## Install PuTTY
 For debugging, it may be necessary to have a terminal application on the host PC.
