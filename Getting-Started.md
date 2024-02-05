@@ -118,6 +118,26 @@ Set your username and password and the set up will be complete!
 
 ![image](https://github.com/Legohead259/MicroROS-ESC-Firmware/assets/8077426/1e38f64c-d97f-4b68-a6c4-cb02518b02f9)
 
+## Setting Up ROS
+Once you have the Ubuntu WSL2 environment set up, we need to install ROS2.
+The [guide](https://docs.ros.org/en/iron/Installation/Ubuntu-Install-Debians.html) walks you through the process, but I have already created an installation script to automate most of the process.
+Clone this repository into the home directory of your WSL2 installation with:
+
+```
+git clone https://github.com/Legohead259/MicroROS-ESC-Firmware
+```
+
+Navigate to the `scripts/` directory within the repository and execute the following command:
+
+```
+chmod +x ws-initialize-linux.sh && ./ws-initialize-linux.sh
+```
+
+This script will install ROS2 and MicroROS automatically and clone the other repositories used for this project.
+
+[!NOTE]
+Once this script completes, it will automatically restart your WSL2 instance once complete.
+
 ## Install PuTTY
 For debugging, it may be necessary to have a terminal application on the host PC.
 It is strongly recommended to install to install [PuTTY](https://putty.org/) and use it to connect to a serial converter.
